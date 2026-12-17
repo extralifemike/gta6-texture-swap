@@ -19,7 +19,13 @@ Made by extralifemike. Early version (0.7.2): it works on the author's PC; pleas
 
 ## Install
 
-1. Copy `texswap.asi` to `Vodka\plugins\`.
+**Easiest:** download `gta6-texture-swap-0.7.2.zip` from the Releases page and unzip it into your
+`...\Grand Theft Auto VI` folder (the one with `game` and `Vodka` in it). Then put `vicerpf.exe` in
+`texswap-tool\`.
+
+**By hand**, from this repo:
+
+1. Copy `plugin\bin\texswap.asi` to `Vodka\plugins\`.
 2. Make an empty folder `Vodka\plugins\texswap\`. Texture files and the plugin's log go there.
 3. Copy `scripts\texswap.luau` to `Vodka\scripts\`.
 4. Copy the `tool` folder to `...\Grand Theft Auto VI\texswap-tool\` (next to `game` and `Vodka`), and put
